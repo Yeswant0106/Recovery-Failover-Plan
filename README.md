@@ -1,6 +1,6 @@
 # SpendWise · Azure disaster recovery
 
-[![Recovery document integrity](https://github.com/Yeswant0106/Recovery-Failover-Plan/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/Recovery-Failover-Plan/actions/workflows/ci.yml)
+[![Recovery document integrity](https://github.com/Yeswant0106/azure-disaster-recovery/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/azure-disaster-recovery/actions/workflows/ci.yml)
 
 A recovery planning case study for SpendWise using Azure Site Recovery.
 
